@@ -31,4 +31,5 @@ The code is private. I can walk through it on a call.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/noureldien-islam/)
+- Portfolio: [noureldien-islam.github.io](https://noureldien-islam.github.io)
+- LinkedIn: [linkedin.com/in/noureldien-islam](https://www.linkedin.com/in/noureldien-islam/)
